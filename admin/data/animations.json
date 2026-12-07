@@ -1,0 +1,22 @@
+{
+  "slots": {
+    "typing": {
+      "label": "敲键盘",
+      "file": "typing.gif",
+      "size": 7354915,
+      "updatedAt": "2026-12-07T05:57:28.544Z"
+    },
+    "mouse": {
+      "label": "移动鼠标",
+      "file": "mouse.gif",
+      "size": 4797962,
+      "updatedAt": "2026-12-07T05:57:34.075Z"
+    },
+    "handover": {
+      "label": "换班对峙",
+      "file": "handover.gif",
+      "size": 4670051,
+      "updatedAt": "2026-12-07T05:57:40.516Z"
+    }
+  }
+}

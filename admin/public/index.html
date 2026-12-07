@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Clack Clack 动图后台</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo">🐾</span>
+      <div>
+        <h1>Clack Clack 动图后台</h1>
+        <p class="sub">上传 / 替换 / 管理桌宠的动画图（GIF / PNG / WEBP）</p>
+      </div>
+    </div>
+    <button id="addBtn" class="btn primary">＋ 新增动图</button>
+  </header>
+
+  <main>
+    <div id="grid" class="grid"></div>
+    <p id="empty" class="empty" hidden>还没有任何动图，点右上角「新增动图」开始吧～</p>
+  </main>
+
+  <!-- 新增弹窗 -->
+  <div id="modal" class="modal" hidden>
+    <div class="modal-card">
+      <h2 id="modalTitle">新增动图</h2>
+      <label class="field">
+        <span>标识名 <em>（英文 / 数字 / - / _，用作文件名）</em></span>
+        <input id="slotInput" type="text" placeholder="例如 typing" autocomplete="off">
+      </label>
+      <label class="field">
+        <span>显示名称 <em>（可中文，可选）</em></span>
+        <input id="labelInput" type="text" placeholder="例如 敲键盘" autocomplete="off">
+      </label>
+      <label class="field">
+        <span>选择图片 <em>（GIF / PNG / WEBP / JPEG，≤25MB）</em></span>
+        <input id="fileInput" type="file" accept="image/gif,image/png,image/webp,image/jpeg">
+      </label>
+      <div class="modal-actions">
+        <button id="cancelBtn" class="btn">取消</button>
+        <button id="saveBtn" class="btn primary">保存</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 预览灯箱 -->
+  <div id="lightbox" class="lightbox" hidden>
+    <img id="lightboxImg" alt="预览">
+  </div>
+
+  <div id="toast" class="toast" hidden></div>
+  <input id="hiddenFile" type="file" accept="image/gif,image/png,image/webp,image/jpeg" hidden>
+
+  <script src="/app.js"></script>
+</body>
+</html>
